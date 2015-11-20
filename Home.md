@@ -15,3 +15,6 @@ Welcome to the Ute-WRF wiki! This page is _obviously_ under construction.
 `from terrain_colormap import *`
 `plt.pcolormesh(x,y,height,cmap=terrain_cmap_256())`
 ![HRRR domain terrain height and water mask](http://home.chpc.utah.edu/~u0553130/HRRR_WRF/model_domains.png)
+
+**Colormap Hints**
+There are some predefined colormaps in matplotlib, and I have created a terrain map of Utah with each. You can view them here: http://kbkb-wx-python.blogspot.com/2015/11/python-colormaps.html
