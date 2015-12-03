@@ -18,3 +18,8 @@ Welcome to the Ute-WRF wiki! This page is _obviously_ under construction.
 
 **Colormap Hints**
 There are some predefined colormaps in matplotlib, and I have created a terrain map of Utah with each. You can view them here: http://kbkb-wx-python.blogspot.com/2015/11/python-colormaps.html
+
+***
+
+**read_tslist.py** will read in the tslist, or time series list, for which WRF output is stored at the specified location. See more info about the tslist option in WRF [here](http://www2.mmm.ucar.edu/wrf/users/docs/user_guide_V3/users_guide_chap5.htm#timeseries). May be useful in creating plots like this that show all the locations in the tslist...
+![](http://home.chpc.utah.edu/~u0553130/MS/TS_locations.png)
