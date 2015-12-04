@@ -21,5 +21,5 @@ There are some predefined colormaps in matplotlib, and I have created a terrain 
 
 ***
 
-**read_tslist.py** will read in the tslist, or time series list, for which WRF output is stored at the specified location. See more info about the tslist option in WRF [here](http://www2.mmm.ucar.edu/wrf/users/docs/user_guide_V3/users_guide_chap5.htm#timeseries). May be useful in creating plots like this that show all the locations in the tslist...
+**read_tslist.py** will read in the tslist, or time series list, for which WRF output is stored at the specified location. An example of a tslist file is found in this repository. For more info about the tslist option in WRF look [here](http://www2.mmm.ucar.edu/wrf/users/docs/user_guide_V3/users_guide_chap5.htm#timeseries). This python script can create plots like this that show all the locations in the tslist...
 ![](http://home.chpc.utah.edu/~u0553130/MS/TS_locations.png)
