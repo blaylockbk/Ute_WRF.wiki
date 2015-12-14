@@ -23,3 +23,12 @@ There are some predefined colormaps in matplotlib, and I have created a terrain 
 
 **read_tslist.py** will read in the tslist, or time series list, for which WRF output is stored at the specified location. An example of a tslist file is found in this repository. For more info about the tslist option in WRF look [here](http://www2.mmm.ucar.edu/wrf/users/docs/user_guide_V3/users_guide_chap5.htm#timeseries). This python script can create plots like this that show all the locations in the tslist...
 ![](http://home.chpc.utah.edu/~u0553130/MS/TS_locations.png)
+
+
+
+***
+**time_height.py** creates a time-height plot of potential temperature, wind direction, wind speed, and mixing ratio at stations defined by the tslist. Uses the STATION.d0Y.XX files where Y is the domain number and XX is the PH, TH, UU, VV, and QV vertical profile output files.
+![time_height.py](http://home.chpc.utah.edu/~u0553130/MS/timeheight/NAA_Theta-WindDir.png)
+
+
+***
