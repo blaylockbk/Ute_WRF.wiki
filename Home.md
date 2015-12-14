@@ -32,3 +32,5 @@ There are some predefined colormaps in matplotlib, and I have created a terrain 
 
 
 ***
+**time_series.py** creates a time series plot of weather observations from the MesoWest API  and WRF output. This version has the ability to plot up two different WRF runs to see a comparison.
+![time_series.py Image](http://home.chpc.utah.edu/~u0553130/MS/timeseries/early/303/NAA_lake299.png)
