@@ -41,3 +41,7 @@ There are some predefined colormaps in matplotlib, and I have created a terrain 
 ![Vertical Profile](http://home.chpc.utah.edu/~u0553130/MS/vertprofile/303/KSLC/KSLC_Jun18_0000.png)
 
 ***
+**cross_section_wrfout.py** Plots a cross section of from the wrfout file. You need to know the grid location of where you want the cross section at.
+![cross section location](http://home.chpc.utah.edu/~u0553130/MS/crosssection/Xsection.png)
+![cross section](http://home.chpc.utah.edu/~u0553130/MS/crosssection/2015Jun18-0800.png)
+***
