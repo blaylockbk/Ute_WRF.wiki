@@ -45,3 +45,10 @@ There are some predefined colormaps in matplotlib, and I have created a terrain 
 ![cross section location](http://home.chpc.utah.edu/~u0553130/MS/crosssection/Xsection.png)
 ![cross section](http://home.chpc.utah.edu/~u0553130/MS/crosssection/2015Jun18-0800.png)
 ***
+
+***
+**landuse_colormap.py** Sets colormap for various landuse categories used in WRF. Below is and example of MODIS landuse color scheme used.
+![](http://home.chpc.utah.edu/~u0553130/Brian_Blaylock/images/lanuse_changes_and_Sat.png)
+***
+
+
