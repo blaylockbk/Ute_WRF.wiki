@@ -51,4 +51,9 @@ There are some predefined colormaps in matplotlib, and I have created a terrain 
 ![](http://home.chpc.utah.edu/~u0553130/Brian_Blaylock/images/lanuse_changes_and_Sat.png)
 ***
 
+**plot_model_levs.py** Plots the model levels over a cross section of your domain
+![](http://home.chpc.utah.edu/~u0553130/MS/ModelLevels/30.png)
+
+***
+
 
