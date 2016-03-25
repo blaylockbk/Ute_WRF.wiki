@@ -2,7 +2,7 @@ Welcome to the Ute-WRF wiki! This page is _obviously_ under construction.
 
 ***
 
-**subdomains.py** is a handy dictionary/function that returns the latitude and longitude for various subdomains you may wish to plot WRF data for. It's easy to add any domain you want by adding a new item in the dictionary. Just copy and paste on of the subdomains as a template.
+**custom_domains.py** is a handy dictionary/function that returns the latitude and longitude for various subdomains you may wish to plot WRF data for. It's easy to add any domain you want by adding a new item in the dictionary. Just copy and paste on of the subdomains as a template.
 
 ![](http://home.chpc.utah.edu/~u0553130/git_hub/subdomains.png)
 
@@ -15,6 +15,8 @@ Welcome to the Ute-WRF wiki! This page is _obviously_ under construction.
 `from terrain_colormap import *`
 `plt.pcolormesh(x,y,height,cmap=terrain_cmap_256())`
 ![HRRR domain terrain height and water mask](http://home.chpc.utah.edu/~u0553130/HRRR_WRF/model_domains.png)
+
+**landuse_colormaps.py** is a custom colormap for different types of WRF land use categories. Supports NLCD, MODIS, and USGS.
 
 **Colormap Hints**
 There are some predefined colormaps in matplotlib, and I have created a terrain map of Utah with each. You can view them here: http://kbkb-wx-python.blogspot.com/2015/11/python-colormaps.html
